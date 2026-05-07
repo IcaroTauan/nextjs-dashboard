@@ -6,8 +6,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-     <body className={`${inter.className} antialiased`}>{children}</body>
+    <html lang="pt-BR">
+     <body className={`${inter.className} antialiased`}>
+     <h1>Meu Site</h1>
+      {children}</body>
     </html>
   );
 }
